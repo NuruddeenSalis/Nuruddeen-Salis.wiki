@@ -1,1 +1,1 @@
-[Nuruddeen Salis ](https://github.com/NuruddeenSalis/Nuruddeen-Salis.wiki.git)
+https://github.com/NuruddeenSalis/Nuruddeen-Salis.wiki.git
