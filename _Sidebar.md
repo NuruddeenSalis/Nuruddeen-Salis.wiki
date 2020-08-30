@@ -1,1 +1,1 @@
-https://github.com/NuruddeenSalis/Nuruddeen-Salis.wiki.git
+[Nuruddeen The Light NG](https://devpost.com/software/help-them-l47ynh/joins/LIt1Z65Z3Qh1R9rzCWT22w)
